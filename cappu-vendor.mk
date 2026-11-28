@@ -6,8 +6,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/cappu/proprietary/etc/audio_effects.conf:system/etc/audio_effects.conf \
     vendor/xiaomi/cappu/proprietary/etc/audio_policy_configuration.xml:system/etc/audio_policy_configuration.xml \
     vendor/xiaomi/cappu/proprietary/etc/audio_policy_volumes.xml:system/etc/audio_policy_volumes.xml \
-    vendor/xiaomi/cappu/proprietary/etc/bluetooth/bt_did.conf:system/etc/bluetooth/bt_did.conf \
-    vendor/xiaomi/cappu/proprietary/etc/bluetooth/bt_stack.conf:system/etc/bluetooth/bt_stack.conf \
     vendor/xiaomi/cappu/proprietary/etc/bluetooth/internal_iot_devlist.conf:system/etc/bluetooth/internal_iot_devlist.conf \
     vendor/xiaomi/cappu/proprietary/etc/firmware/bcm94356wlsagbl_gpio_hwoob.txt:system/etc/firmware/bcm94356wlsagbl_gpio_hwoob.txt \
     vendor/xiaomi/cappu/proprietary/etc/firmware/bt/BCM4354A2_001.003.015.0084.0268_ORC.hcd:system/etc/firmware/bt/BCM4354A2_001.003.015.0084.0268_ORC.hcd \
@@ -21,33 +19,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/cappu/proprietary/etc/media_codecs_mediatek_video.xml:system/etc/media_codecs_mediatek_video.xml \
     vendor/xiaomi/cappu/proprietary/etc/media_profiles.xml:system/etc/media_profiles.xml \
     vendor/xiaomi/cappu/proprietary/etc/wifi/p2p_supplicant_overlay.conf:system/etc/wifi/p2p_supplicant_overlay.conf \
-    vendor/xiaomi/cappu/proprietary/etc/wifi/wpa_supplicant.conf:system/etc/wifi/wpa_supplicant.conf \
     vendor/xiaomi/cappu/proprietary/etc/wifi/wpa_supplicant_overlay.conf:system/etc/wifi/wpa_supplicant_overlay.conf \
-    vendor/xiaomi/cappu/proprietary/lib/egl/libGLES_android.so:system/lib/egl/libGLES_android.so \
-    vendor/xiaomi/cappu/proprietary/lib/hw/keystore.default.so:system/lib/hw/keystore.default.so \
-    vendor/xiaomi/cappu/proprietary/lib/libaudiopolicyenginedefault.so:system/lib/libaudiopolicyenginedefault.so \
-    vendor/xiaomi/cappu/proprietary/lib/libaudiopolicymanagerdefault.so:system/lib/libaudiopolicymanagerdefault.so \
-    vendor/xiaomi/cappu/proprietary/lib/libaudiospdif.so:system/lib/libaudiospdif.so \
     vendor/xiaomi/cappu/proprietary/lib/libcalapi.so:system/lib/libcalapi.so \
-    vendor/xiaomi/cappu/proprietary/lib/libdrm.so:system/lib/libdrm.so \
-    vendor/xiaomi/cappu/proprietary/lib/libprotobuf-cpp-lite.so:system/lib/libprotobuf-cpp-lite.so \
-    vendor/xiaomi/cappu/proprietary/lib/libsoftkeymaster.so:system/lib/libsoftkeymaster.so \
-    vendor/xiaomi/cappu/proprietary/lib/libsoundtrigger.so:system/lib/libsoundtrigger.so \
-    vendor/xiaomi/cappu/proprietary/lib64/egl/libGLES_android.so:system/lib64/egl/libGLES_android.so \
-    vendor/xiaomi/cappu/proprietary/lib64/hw/keystore.default.so:system/lib64/hw/keystore.default.so \
-    vendor/xiaomi/cappu/proprietary/lib64/libaudiopolicyenginedefault.so:system/lib64/libaudiopolicyenginedefault.so \
-    vendor/xiaomi/cappu/proprietary/lib64/libaudiopolicymanagerdefault.so:system/lib64/libaudiopolicymanagerdefault.so \
-    vendor/xiaomi/cappu/proprietary/lib64/libaudiospdif.so:system/lib64/libaudiospdif.so \
     vendor/xiaomi/cappu/proprietary/lib64/libcalapi.so:system/lib64/libcalapi.so \
     vendor/xiaomi/cappu/proprietary/lib64/libdisplayfeature.so:system/lib64/libdisplayfeature.so \
-    vendor/xiaomi/cappu/proprietary/lib64/libdrm.so:system/lib64/libdrm.so \
-    vendor/xiaomi/cappu/proprietary/lib64/liblogwrap.so:system/lib64/liblogwrap.so \
-    vendor/xiaomi/cappu/proprietary/lib64/libsoftkeymaster.so:system/lib64/libsoftkeymaster.so \
-    vendor/xiaomi/cappu/proprietary/lib64/libsoundtrigger.so:system/lib64/libsoundtrigger.so \
-    vendor/xiaomi/cappu/proprietary/vendor/app/AtciService/AtciService.apk:system/vendor/app/AtciService/AtciService.apk \
-    vendor/xiaomi/cappu/proprietary/vendor/app/EngineerMode/EngineerMode.apk:system/vendor/app/EngineerMode/EngineerMode.apk \
-    vendor/xiaomi/cappu/proprietary/vendor/app/MTKLogger/MTKLogger.apk:system/vendor/app/MTKLogger/MTKLogger.apk \
-    vendor/xiaomi/cappu/proprietary/vendor/app/MiraVision/MiraVision.apk:system/vendor/app/MiraVision/MiraVision.apk \
     vendor/xiaomi/cappu/proprietary/vendor/bin/aal:system/vendor/bin/aal \
     vendor/xiaomi/cappu/proprietary/vendor/bin/aee:system/vendor/bin/aee \
     vendor/xiaomi/cappu/proprietary/vendor/bin/aee_archive:system/vendor/bin/aee_archive \
@@ -109,10 +84,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/cappu/proprietary/vendor/etc/mtk_omx_core.cfg:system/vendor/etc/mtk_omx_core.cfg \
     vendor/xiaomi/cappu/proprietary/vendor/etc/mtklog-config.prop:system/vendor/etc/mtklog-config.prop \
     vendor/xiaomi/cappu/proprietary/vendor/etc/partition_permission.sh:system/vendor/etc/partition_permission.sh \
-    vendor/xiaomi/cappu/proprietary/vendor/etc/recovery.fstab:system/vendor/etc/recovery.fstab \
     vendor/xiaomi/cappu/proprietary/vendor/etc/slp_conf:system/vendor/etc/slp_conf \
     vendor/xiaomi/cappu/proprietary/vendor/etc/throttle.sh:system/vendor/etc/throttle.sh \
-    vendor/xiaomi/cappu/proprietary/vendor/etc/vold.fstab:system/vendor/etc/vold.fstab \
     vendor/xiaomi/cappu/proprietary/vendor/etc/vold.fstab.fat.nand:system/vendor/etc/vold.fstab.fat.nand \
     vendor/xiaomi/cappu/proprietary/vendor/etc/vold.fstab.nand:system/vendor/etc/vold.fstab.nand \
     vendor/xiaomi/cappu/proprietary/vendor/firmware/WIFI_RAM_CODE_MT6630:system/vendor/firmware/WIFI_RAM_CODE_MT6630 \
@@ -275,8 +248,6 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/cappu/proprietary/vendor/lib/libvp8enc_sa.ca7.so:system/vendor/lib/libvp8enc_sa.ca7.so \
     vendor/xiaomi/cappu/proprietary/vendor/lib/libvp9dec_sa.ca7.so:system/vendor/lib/libvp9dec_sa.ca7.so \
     vendor/xiaomi/cappu/proprietary/vendor/lib/libvt_custom.so:system/vendor/lib/libvt_custom.so \
-    vendor/xiaomi/cappu/proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so:system/vendor/lib/mediadrm/libdrmclearkeyplugin.so \
-    vendor/xiaomi/cappu/proprietary/vendor/lib/mediadrm/libmockdrmcryptoplugin.so:system/vendor/lib/mediadrm/libmockdrmcryptoplugin.so \
     vendor/xiaomi/cappu/proprietary/vendor/lib/mediadrm/libwvdrmengine.so:system/vendor/lib/mediadrm/libwvdrmengine.so \
     vendor/xiaomi/cappu/proprietary/vendor/lib64/drm/libdrmctaplugin.so:system/vendor/lib64/drm/libdrmctaplugin.so \
     vendor/xiaomi/cappu/proprietary/vendor/lib64/drm/libdrmmtkplugin.so:system/vendor/lib64/drm/libdrmmtkplugin.so \
@@ -413,11 +384,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/cappu/proprietary/vendor/lib64/liburee_meta_drmkeyinstall_v2.so:system/vendor/lib64/liburee_meta_drmkeyinstall_v2.so \
     vendor/xiaomi/cappu/proprietary/vendor/lib64/libusc.so:system/vendor/lib64/libusc.so \
     vendor/xiaomi/cappu/proprietary/vendor/lib64/libvcodec_utility.so:system/vendor/lib64/libvcodec_utility.so \
-    vendor/xiaomi/cappu/proprietary/vendor/lib64/mediadrm/libdrmclearkeyplugin.so:system/vendor/lib64/mediadrm/libdrmclearkeyplugin.so \
-    vendor/xiaomi/cappu/proprietary/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so:system/vendor/lib64/mediadrm/libmockdrmcryptoplugin.so \
     vendor/xiaomi/cappu/proprietary/vendor/res/images/lcd_test_00.png:system/vendor/res/images/lcd_test_00.png \
     vendor/xiaomi/cappu/proprietary/vendor/res/images/lcd_test_01.png:system/vendor/res/images/lcd_test_01.png \
     vendor/xiaomi/cappu/proprietary/vendor/res/images/lcd_test_02.png:system/vendor/res/images/lcd_test_02.png \
     vendor/xiaomi/cappu/proprietary/vendor/res/sound/ringtone.wav:system/vendor/res/sound/ringtone.wav \
-    vendor/xiaomi/cappu/proprietary/vendor/res/sound/testpattern1.wav:system/vendor/res/sound/testpattern1.wav \
-    vendor/xiaomi/cappu/proprietary/vendor/vendor/etc/audio_effects.conf:system/vendor/vendor/etc/audio_effects.conf
+    vendor/xiaomi/cappu/proprietary/vendor/res/sound/testpattern1.wav:system/vendor/res/sound/testpattern1.wav
